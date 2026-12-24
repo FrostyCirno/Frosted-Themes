@@ -7,7 +7,7 @@ A collection of themes and stuff I use
 <summary><h2>Frosted-Wallpapers</h2></summary>
 <details>
 
-Tons off wallpapers!
+My personal Wallpaper Repo!
 Wallpapers that I believe to be AI Generated / AI Assisted will be marked with AIG or AIA
 Also attempting to give credit for the images, please leave an issue if I am missing credit
 
@@ -87,7 +87,7 @@ Assets.txt shows what to actually install
 <summary><h2>Frosted-Retroflow</h2></summary>
 <details>
 
-Music made by SkyNote, please contact me if you want your music taken down
+Music uploaded by SkyNote, please contact me if you want your music taken down
 https://www.youtube.com/@SkyNote-1126
 
 </details>
